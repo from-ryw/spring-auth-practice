@@ -11,3 +11,6 @@ HELP.md
 
 # env
 .env
+
+# Local profile (DB 비밀번호 등 포함)
+src/main/resources/application-local.properties

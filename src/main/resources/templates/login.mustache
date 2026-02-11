@@ -1,0 +1,23 @@
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>security7 login</title>
+</head>
+<body>
+  login page
+
+  <form action="/login" method="post">
+    <input type="text" name="username" required placeholder="username">
+    <input type="password" name="password" required placeholder="password">
+    <label>
+      <input type="checkbox" name="remeber-me"/>
+      로그인 유지
+    </label>
+    <input type="hidden" name="_csrf" value="{{_csrf.token}}">
+    <button type="submit">login</button>
+  </form>
+</body>
+</html>
